@@ -1,0 +1,12 @@
+Django==4.2.16
+psycopg2-binary==2.9.9
+djangorestframework==3.15.1
+python-dotenv==1.0.0
+celery==5.3.6
+redis==5.0.1
+django-redis==5.4.0
+gunicorn==22.0.0
+requests==2.32.3
+pydantic==2.6.4
+langchain==0.2.16
+langchain-community==0.2.16
